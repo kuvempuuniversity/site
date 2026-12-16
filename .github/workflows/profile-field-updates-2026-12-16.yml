@@ -1,0 +1,174 @@
+name: Profile field updates 2026-12-16
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile-field-updates-2026-12-16.yml
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: profile-field-updates-2026-12-16
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Apply approved profile fields (no citation or publication data)
+        run: |
+          cat > /tmp/apply_profile_updates.py <<'PY'
+          """Apply the 2026-12-16 profile updates to data/faculty.json and data/research-students.json.
+
+          Usage (from the repo root):
+              python scripts/apply_profile_updates_2026_12_16.py            # dry run, prints a report
+              python scripts/apply_profile_updates_2026_12_16.py --write    # writes the files
+
+          Only the fields listed below are touched. Existing values are reported before they are replaced.
+          """
+          import copy
+          import json
+          import re
+          import sys
+          from pathlib import Path
+
+          BOTH = ('faculty', 'students')
+
+          UPDATES = [
+           {'id': 'kavana-s', 'roles': BOTH, 'set': {
+              'orcid': '0009-0003-4902-2542', 'email': 'kavanaa1220@gmail.com'}, 'alias_old_email': True},
+           {'id': 'chandana-h-p', 'roles': BOTH, 'set': {'orcid': '0009-0000-2867-2245'}},
+           {'id': 'kotresh-k-r', 'roles': ('faculty',), 'set': {
+              'biography': "An accomplished researcher and educator with 14 years of rigorous research experience and 6 years of teaching excellence in advanced biochemical sciences, he holds both an M.Sc. and a Ph.D. in Biochemistry from Kuvempu University. Combining a strong academic foundation with broad research perspectives, he has established an active academic footprint by mentoring students and contributing to contemporary developments in the life sciences. His interdisciplinary research program bridges fundamental biochemistry with practical, eco-friendly technological applications, focusing on four core areas: nanobiotechnology (synthesis, characterization, and biomedical or environmental applications of nanomaterials), protein and enzyme chemistry (structure-function relationships, catalysis, and protein engineering), forensic toxicology (analytical detection, toxicological mechanisms, and biochemical markers of poisons and xenobiotics), and bioremediation (biological degradation and detoxification of environmental pollutants using microbial and enzymatic agents).",
+              'scholar_url': 'https://scholar.google.com/citations?user=UpsTuTwAAAAJ&hl=en',
+              'linkedin_url': 'https://www.linkedin.com/in/dr-kotresh-rajshekar-96908257'}},
+           {'id': 'sandeep-dongre', 'roles': ('faculty',), 'set': {
+              'biography': "I hold a Ph.D. in Physics with a specialization in Nuclear Physics and have around four years of teaching experience in postgraduate Physics. My teaching expertise includes Classical Mechanics and Nuclear Physics, along with practical laboratory courses in General Physics, Electronics and Nuclear Physics. I am passionate about teaching and making fundamental physics concepts understandable through systematic explanations, practical demonstrations and real-world applications. I also have experience in guiding M.Sc. student research projects.\n\nMy primary area of research is Environmental Radioactivity, with particular emphasis on radon and thoron activity concentrations, radon exhalation rates in soil and building materials, and the influence of environmental and meteorological parameters on radon distribution in the Shankaraghatta region. My research expertise includes radiation monitoring, gamma-ray spectrometry, radon measurement techniques, radiological dose assessment and environmental radiation studies. I have contributed to several research publications in national and international peer-reviewed journals. My broader academic interests include Nuclear Physics, Radiation Detection and Measurement, Radiation Protection, and the application of experimental physics to environmental and societal challenges.",
+              'research_interests': 'Environmental Radioactivity, Radon, Thoron, Radon Exhalation Rate, Soil Radioactivity, Building Materials, Atmospheric Radon Concentration, Gamma-Ray Spectrometry, Radiation Monitoring, Environmental Parameters, Meteorological Parameters, Radiological Dose Assessment, Nuclear Physics, Classical Mechanics, Radiation Protection, Radiation Detection and Measurement'}},
+           {'id': 'pruthviraj-d', 'roles': ('students',), 'set': {
+              'biography': 'My research interests lie in studying the broad adjuvant potential of scorpion venom and venom-derived bioactive molecules as adjuvants for viral vaccines. In parallel, I am also involved in the development of a KFDV-specific rapid diagnostic kit.'}},
+           {'id': 'lokesh-st', 'roles': ('faculty',), 'set': {
+              'scholar_url': 'https://scholar.google.com/citations?user=gAc-CGcAAAAJ&hl=en'}},
+           {'id': 'vikas-r', 'roles': ('faculty',), 'set': {
+              'scholar_url': 'https://scholar.google.com/citations?user=csvkFAkAAAAJ&hl=en',
+              'biography': "Dedicated and experienced academic professional in the field of Applied Botany, with a strong educational background and passion for teaching and learning. holds a Bachelor of Science (B.Sc.) degree in CBZ (Chemistry, Botany and Zoology) and a Master of Science (M.Sc.) degree in Applied Botany in Kuvempu University, Therafter  successfully qualified the Karnataka State Eligibility Test (KSET), demonstrating academic competence and eligibility for teaching at the higher education level. With 8 years of teaching experience,  developed expertise in teaching botanical concepts, facilitating student learning, and creating an engaging academic environment.  Teaching interests include plant sciences, applied botany, plant biochemistry, plant physiology, and related areas of botanical studies. As a Guest Lecturer in Applied Botany, committed to delivering quality education, encouraging scientific curiosity, and nurturing students' knowledge and understanding of plant science."}},
+           {'id': 'venkatesh', 'roles': BOTH, 'set': {
+              'scholar_url': 'https://scholar.google.com/citations?user=WRMwVGQAAAAJ&hl=en'}},
+           {'id': 'ic-bhavani-mh', 'roles': BOTH, 'set': {
+              'biography': 'I am passionate about Organic chemistry, Heterocyclic compounds, and the development of innovative Green synthesis methodologies. My vision is to transform curiosity into knowledge, knowledge into innovation, and research into meaningful contributions to science.'}},
+           {'id': 'kn-nellikatte-siddesh', 'roles': ('faculty',), 'set': {
+              'scholar_url': 'https://scholar.google.com/citations?user=XMjuSNwAAAAJ&hl=en'}},
+           {'id': 'dhanyakumari', 'roles': BOTH, 'set': {
+              'scholar_url': 'https://scholar.google.com/citations?user=XWPgFdQAAAAJ&hl=en'}},
+           {'id': 'nayanashree-g', 'roles': ('faculty',), 'set': {
+              'biography': 'My research focuses on the biodegradation of natural rubber, exploring microbial mechanisms for sustainable waste management and environmental remediation. Alongside my research, I teach courses in agricultural microbiology, phytopathology, mycology, plant-microbe interactions, and food and dairy microbiology. I am dedicated to mentoring students and guiding both laboratory and field-based studies in applied microbiology.'}},
+           {'id': 'chaitra-kn', 'roles': BOTH, 'set': {
+              'biography': 'My research focuses on medicinal plants and their associated endophytic fungi, particularly their potential antifungal activity against mucormycosis-causing pathogens. I am exploring the green synthesis of silver nanoparticles using endophytic fungal culture filtrates and investigating their potential as antifungal agents against clinically relevant Mucorales. My work integrates medical mycology, endophytic fungal research, and green nanotechnology to explore promising approaches for antifungal development. I am interested in developing sustainable, biologically mediated strategies to address challenging fungal infections.',
+              'academic_journey': 'MSc in Microbiology, Kuvempu University, Shankaraghatta 2022 BSc in Botany, Chemistry, Microbiology, Sir M. V. Science College, Bommanakatte, Bhadravathi 2020'},
+            'drop': ['biography_incomplete', 'biography_draft']},
+          ]
+
+          SKIPPED = [
+           'Venkatesh Jugal ORCID: "009-0001-2539-1533" is not a valid ORCID (first block has 3 digits), and this person is in the import script WITHHELD_ORCIDS list.',
+           'Nayanashree Scholar link is a Scholar search-results URL, not a profile (no user= id); it was not added.',
+           'Halaswamy M V ORCID 0009-0007-3505-1587 is already on the profile; no change.',
+          ]
+
+          ORCID = re.compile(r'\d{4}-\d{4}-\d{4}-\d{3}[\dX]')
+
+
+          def main(root, write):
+              root = Path(root)
+              files = {'faculty': root / 'data/faculty.json', 'students': root / 'data/research-students.json'}
+              data = {role: json.loads(path.read_text(encoding='utf-8')) for role, path in files.items()}
+              records = {'faculty': data['faculty']['faculty'], 'students': data['students']['students']}
+              original = copy.deepcopy(records)
+              journeys_path = root / 'data/academic-journeys.json'
+              journeys = json.loads(journeys_path.read_text(encoding='utf-8')) if journeys_path.exists() else None
+              report, errors = [], []
+              for update in UPDATES:
+                  for role in update['roles']:
+                      match = [r for r in records[role] if r['id'] == update['id']]
+                      if len(match) != 1:
+                          errors.append(f"{role}:{update['id']} found {len(match)} times")
+                          continue
+                      item = match[0]
+                      if 'orcid' in update['set'] and not ORCID.fullmatch(update['set']['orcid']):
+                          errors.append(f"{role}:{update['id']} invalid ORCID")
+                          continue
+                      for field, value in update['set'].items():
+                          old = item.get(field)
+                          if old == value:
+                              continue
+                          if field == 'email' and old and update.get('alias_old_email'):
+                              aliases = item.setdefault('email_aliases', [])
+                              if old not in aliases:
+                                  aliases.append(old)
+                          item[field] = value
+                          report.append(f"{role}:{item['id']} {field}: {'(empty)' if not old else str(old)[:50]!r} -> {str(value)[:50]!r}")
+                          if field == 'academic_journey' and role == 'faculty' and journeys is not None:
+                              journeys[item['id']] = value
+                      for field in update.get('drop', []):
+                          if field in item:
+                              del item[field]
+                              report.append(f"{role}:{item['id']} removed {field}")
+              allowed = {}
+              for u in UPDATES:
+                  for role in u['roles']:
+                      allowed[(role, u['id'])] = set(u['set']) | set(u.get('drop', [])) | {'email_aliases'}
+              for role in BOTH:
+                  for before, after in zip(original[role], records[role]):
+                      changed = {k for k in set(before) | set(after) if before.get(k) != after.get(k)}
+                      if changed - allowed.get((role, after['id']), set()):
+                          errors.append(f"unexpected change in {role}:{after['id']}: {sorted(changed - allowed.get((role, after['id']), set()))}")
+              print('\n'.join(report))
+              print('\nNot applied:\n- ' + '\n- '.join(SKIPPED))
+              if errors:
+                  print('\nERRORS (nothing written):\n- ' + '\n- '.join(errors))
+                  return 1
+              if write:
+                  for role, path in files.items():
+                      path.write_text(json.dumps(data[role], ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+                  if journeys is not None:
+                      journeys_path.write_text(json.dumps(journeys, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+                  print('\nWritten.')
+              else:
+                  print('\nDry run only. Re-run with --write to save.')
+              return 0
+
+
+          if __name__ == '__main__':
+              sys.exit(main(Path.cwd(), '--write' in sys.argv))
+          PY
+          python /tmp/apply_profile_updates.py --write
+      - name: Validate data and profile renderers
+        run: |
+          python -m json.tool data/faculty.json > /dev/null
+          python -m json.tool data/research-students.json > /dev/null
+          python -m json.tool data/academic-journeys.json > /dev/null
+          node --check assets/js/faculty.js
+      - name: Commit approved profile fields
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/faculty.json data/research-students.json data/academic-journeys.json
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Add approved biographies, ORCID, Scholar and LinkedIn links to existing profiles"
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Request GitHub Pages rebuild
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"

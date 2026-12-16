@@ -154,7 +154,8 @@
       "phd_supervisor": "Dr. Shrishail H C",
       "orcid": "",
       "designation": "PhD candidate (teaching)",
-      "photo": "../students/ab-venkatesh.png"
+      "photo": "../students/ab-venkatesh.png",
+      "scholar_url": "https://scholar.google.com/citations?user=WRMwVGQAAAAJ&hl=en"
     },
     {
       "id": "shashiraj-kn",
@@ -243,7 +244,7 @@
       "department": "Applied Botany",
       "email": "mrvikasrajvr@gmail.com",
       "teaches": true,
-      "biography": "Passionate about teaching, learning and research to inspire young minds towards scientific excellence, creative thinking and innovative discoveries in plant sciences.",
+      "biography": "Dedicated and experienced academic professional in the field of Applied Botany, with a strong educational background and passion for teaching and learning. holds a Bachelor of Science (B.Sc.) degree in CBZ (Chemistry, Botany and Zoology) and a Master of Science (M.Sc.) degree in Applied Botany in Kuvempu University, Therafter  successfully qualified the Karnataka State Eligibility Test (KSET), demonstrating academic competence and eligibility for teaching at the higher education level. With 8 years of teaching experience,  developed expertise in teaching botanical concepts, facilitating student learning, and creating an engaging academic environment.  Teaching interests include plant sciences, applied botany, plant biochemistry, plant physiology, and related areas of botanical studies. As a Guest Lecturer in Applied Botany, committed to delivering quality education, encouraging scientific curiosity, and nurturing students' knowledge and understanding of plant science.",
       "research_interests": "Phytochemistry, Nutraceuticals, Cancer biology",
       "academic_journey": "MSc in Applied Botany, Kuvempu University (2016); BEd, Kuvempu University (2011); KSET (2021)",
       "modules_taught": [
@@ -254,7 +255,8 @@
       ],
       "orcid": "0009-0005-1806-3530",
       "designation": "Guest faculty",
-      "photo": "../students/ab-vikas-r.png"
+      "photo": "../students/ab-vikas-r.png",
+      "scholar_url": "https://scholar.google.com/citations?user=csvkFAkAAAAJ&hl=en"
     },
     {
       "id": "rashmi-dc",
@@ -479,7 +481,10 @@
         "Genetic Engineering"
       ],
       "orcid": "0000-0002-0976-5515",
-      "designation": "Guest faculty"
+      "designation": "Guest faculty",
+      "biography": "An accomplished researcher and educator with 14 years of rigorous research experience and 6 years of teaching excellence in advanced biochemical sciences, he holds both an M.Sc. and a Ph.D. in Biochemistry from Kuvempu University. Combining a strong academic foundation with broad research perspectives, he has established an active academic footprint by mentoring students and contributing to contemporary developments in the life sciences. His interdisciplinary research program bridges fundamental biochemistry with practical, eco-friendly technological applications, focusing on four core areas: nanobiotechnology (synthesis, characterization, and biomedical or environmental applications of nanomaterials), protein and enzyme chemistry (structure-function relationships, catalysis, and protein engineering), forensic toxicology (analytical detection, toxicological mechanisms, and biochemical markers of poisons and xenobiotics), and bioremediation (biological degradation and detoxification of environmental pollutants using microbial and enzymatic agents).",
+      "scholar_url": "https://scholar.google.com/citations?user=UpsTuTwAAAAJ&hl=en",
+      "linkedin_url": "https://www.linkedin.com/in/dr-kotresh-rajshekar-96908257"
     },
     {
       "id": "prathibha-s-konkar",
@@ -1145,7 +1150,8 @@
       ],
       "phd_supervisor": "Talavara venkatesh",
       "designation": "PhD candidate (teaching)",
-      "photo": "../students/chm-chandana-hp.png"
+      "photo": "../students/chm-chandana-hp.png",
+      "orcid": "0009-0000-2867-2245"
     },
     {
       "id": "pushpavathi-itte",
@@ -1190,7 +1196,7 @@
       "last_name": "Kavana",
       "department_id": "chemistry",
       "department": "Chemistry",
-      "email": "kavanakavan2012@gmail.com",
+      "email": "kavanaa1220@gmail.com",
       "teaches": true,
       "biography": "My work focuses on synthesis of different heterocyclic compound, after their confirmation will do biological activities and then density function theory and molecular docking studies. I guide master and PhD students.",
       "academic_journey": "PhD in Chemistry Kuvempu University,MSc in Chemistry Kuvempu University (2024),BSc in Chemistry, Botany, Geology,Sahyadri Science College (2021)",
@@ -1200,7 +1206,11 @@
       ],
       "phd_supervisor": "Talvara Venkatesha",
       "designation": "PhD candidate (teaching)",
-      "photo": "../students/chm-kavana-s.png"
+      "photo": "../students/chm-kavana-s.png",
+      "orcid": "0009-0003-4902-2542",
+      "email_aliases": [
+        "kavanakavan2012@gmail.com"
+      ]
     },
     {
       "id": "talavara-venkatesh",
@@ -2165,7 +2175,7 @@
       "name": "Ms. Bhavani M. H.",
       "department_id": "industrial-chemistry",
       "department": "Industrial Chemistry",
-      "biography": "Profile information will be added here.",
+      "biography": "I am passionate about Organic chemistry, Heterocyclic compounds, and the development of innovative Green synthesis methodologies. My vision is to transform curiosity into knowledge, knowledge into innovation, and research into meaningful contributions to science.",
       "research_interests": "Heterocyclic synthesis",
       "designation": "PhD candidate (teaching)",
       "photo": "ic-bhavani-mh.png",
@@ -2602,7 +2612,8 @@
         "Chairman"
       ],
       "orcid": "0009-0005-3466-1215",
-      "linkedin_url": "https://www.linkedin.com/in/dr-nellikatte-s-siddesh-7072b91b4/"
+      "linkedin_url": "https://www.linkedin.com/in/dr-nellikatte-s-siddesh-7072b91b4/",
+      "scholar_url": "https://scholar.google.com/citations?user=XMjuSNwAAAAJ&hl=en"
     },
     {
       "id": "kn-obalesha-t",
@@ -2747,7 +2758,7 @@
       "department_id": "microbiology",
       "email": "Nayanashree.g@gmail.com",
       "research_interests": "Agriculture Microbiology, Phtopathology, Environmental Microbiology",
-      "biography": "Profile information will be added here.",
+      "biography": "My research focuses on the biodegradation of natural rubber, exploring microbial mechanisms for sustainable waste management and environmental remediation. Alongside my research, I teach courses in agricultural microbiology, phytopathology, mycology, plant-microbe interactions, and food and dairy microbiology. I am dedicated to mentoring students and guiding both laboratory and field-based studies in applied microbiology.",
       "orcid": "0009-0002-3451-490X",
       "scholar_url": "",
       "modules_taught": [
@@ -2788,16 +2799,15 @@
       "department_id": "microbiology",
       "email": "chaitragowda.1812@gmail.com",
       "research_interests": "Endophytic fungi, nanotechnology, green synthesis",
-      "biography": "Profile information will be added here.",
-      "biography_incomplete": true,
-      "biography_draft": "My research focuses on medicinal plants and their associated endophytic fungi, particularly their potential antifungal activity against mu",
+      "biography": "My research focuses on medicinal plants and their associated endophytic fungi, particularly their potential antifungal activity against mucormycosis-causing pathogens. I am exploring the green synthesis of silver nanoparticles using endophytic fungal culture filtrates and investigating their potential as antifungal agents against clinically relevant Mucorales. My work integrates medical mycology, endophytic fungal research, and green nanotechnology to explore promising approaches for antifungal development. I am interested in developing sustainable, biologically mediated strategies to address challenging fungal infections.",
       "orcid": "0009-0004-4583-9827",
       "scholar_url": "",
       "modules_taught": [
         "Quantitative genetics"
       ],
       "photo": "mb-chaitra-kn.png",
-      "personal_website": ""
+      "personal_website": "",
+      "academic_journey": "MSc in Microbiology, Kuvempu University, Shankaraghatta 2022 BSc in Botany, Chemistry, Microbiology, Sir M. V. Science College, Bommanakatte, Bhadravathi 2020"
     },
     {
       "id": "thippeswamy-nb",
@@ -2882,7 +2892,7 @@
       "research_interests": "Agricultural Microbiology, Phytophatology",
       "biography": "My specialization is agriculture microbiology and phytopathology. I also worked in cancer work of my PhD work time.",
       "orcid": "0000-0002-5978-2508",
-      "scholar_url": "",
+      "scholar_url": "https://scholar.google.com/citations?user=gAc-CGcAAAAJ&hl=en",
       "modules_taught": [
         "Genetics",
         "Medical Microbiology",
@@ -2936,7 +2946,7 @@
       "research_interests": "Probiotics",
       "biography": "My research focuses on isolating and characterising novel probiotic bacteria from elephants maximus indicus milk to evaluate their probiotic potential as starter culture in dairy processing. Alongside teaching and mentoring masters students, I conduct laboratory investigations into microbial fermentation, nutritional analysis of elephant milk and starter culture development.",
       "orcid": "0009-0007-0801-1272",
-      "scholar_url": "",
+      "scholar_url": "https://scholar.google.com/citations?user=XWPgFdQAAAAJ&hl=en",
       "linkedin_url": "https://www.linkedin.com/in/dhanya-kumari-y-22b2b1189?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
       "modules_taught": [
         "Fundamentals of Microbiology",
@@ -3854,10 +3864,10 @@
       "name": "Sandeep Dongre",
       "department_id": "physics",
       "department": "Physics",
-      "biography": "Will be updated",
+      "biography": "I hold a Ph.D. in Physics with a specialization in Nuclear Physics and have around four years of teaching experience in postgraduate Physics. My teaching expertise includes Classical Mechanics and Nuclear Physics, along with practical laboratory courses in General Physics, Electronics and Nuclear Physics. I am passionate about teaching and making fundamental physics concepts understandable through systematic explanations, practical demonstrations and real-world applications. I also have experience in guiding M.Sc. student research projects.\n\nMy primary area of research is Environmental Radioactivity, with particular emphasis on radon and thoron activity concentrations, radon exhalation rates in soil and building materials, and the influence of environmental and meteorological parameters on radon distribution in the Shankaraghatta region. My research expertise includes radiation monitoring, gamma-ray spectrometry, radon measurement techniques, radiological dose assessment and environmental radiation studies. I have contributed to several research publications in national and international peer-reviewed journals. My broader academic interests include Nuclear Physics, Radiation Detection and Measurement, Radiation Protection, and the application of experimental physics to environmental and societal challenges.",
       "email": "sandyphysics53@gmail.com",
       "orcid": "0000-0001-7484-3180",
-      "research_interests": "Nuclear Physics, Environmental Radio activity, Radon/Thoron studies, Polymer Studies",
+      "research_interests": "Environmental Radioactivity, Radon, Thoron, Radon Exhalation Rate, Soil Radioactivity, Building Materials, Atmospheric Radon Concentration, Gamma-Ray Spectrometry, Radiation Monitoring, Environmental Parameters, Meteorological Parameters, Radiological Dose Assessment, Nuclear Physics, Classical Mechanics, Radiation Protection, Radiation Detection and Measurement",
       "academic_journey": "PhD in Nuclear Physics from Kuvempu University (2025), MSc in Physics from Kuvempu University (2016), BSc in PCM GFGC kadur(2014)",
       "modules_taught": [
         "Classical Mechanics",

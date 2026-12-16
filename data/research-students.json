@@ -72,7 +72,8 @@
       ],
       "supervisor": "Dr. Shrishail H C",
       "orcid": "0009-0007-1190-5226",
-      "research_topic": "Diversity distribution and molecular phylogeny of genus Nothopegia in central western Ghats, Karnataka"
+      "research_topic": "Diversity distribution and molecular phylogeny of genus Nothopegia in central western Ghats, Karnataka",
+      "scholar_url": "https://scholar.google.com/citations?user=WRMwVGQAAAAJ&hl=en"
     },
     {
       "id": "apoorva-p",
@@ -418,7 +419,8 @@
       "programme": "PhD candidate",
       "publications": [],
       "photo_url": "../assets/img/students/chm-chandana-hp.png",
-      "research_topic": "Synthesis of some new nitrogen containing heterocyclic compound and their biological interest"
+      "research_topic": "Synthesis of some new nitrogen containing heterocyclic compound and their biological interest",
+      "orcid": "0009-0000-2867-2245"
     },
     {
       "id": "kavana-s",
@@ -426,7 +428,7 @@
       "last_name": "Kavana",
       "department_id": "chemistry",
       "department": "Chemistry",
-      "email": "kavanakavan2012@gmail.com",
+      "email": "kavanaa1220@gmail.com",
       "teaches": true,
       "biography": "My work focuses on synthesis of different heterocyclic compound, after their confirmation will do biological activities and then density function theory and molecular docking studies. I guide master and PhD students.",
       "academic_journey": "PhD in Chemistry Kuvempu University,MSc in Chemistry Kuvempu University (2024),BSc in Chemistry, Botany, Geology,Sahyadri Science College (2021)",
@@ -439,7 +441,11 @@
       "programme": "PhD candidate",
       "publications": [],
       "photo_url": "../assets/img/students/chm-kavana-s.png",
-      "research_topic": "Synthesis of heterocyclic derivatives containing N/O and their applications"
+      "research_topic": "Synthesis of heterocyclic derivatives containing N/O and their applications",
+      "orcid": "0009-0003-4902-2542",
+      "email_aliases": [
+        "kavanakavan2012@gmail.com"
+      ]
     },
     {
       "id": "sangeetha-kempayya",
@@ -795,7 +801,7 @@
       "name": "Ms. Bhavani M. H.",
       "department_id": "industrial-chemistry",
       "department": "Industrial Chemistry",
-      "biography": "to be sent through mail",
+      "biography": "I am passionate about Organic chemistry, Heterocyclic compounds, and the development of innovative Green synthesis methodologies. My vision is to transform curiosity into knowledge, knowledge into innovation, and research into meaningful contributions to science.",
       "research_interests": "Heterocyclic synthesis",
       "published": true,
       "programme": "PhD candidate",
@@ -1468,7 +1474,7 @@
       "social_links": {
         "instagram": "https://www.instagram.com/pruthviii_2701?dlrf=eTExaHU3b2t5bGlv"
       },
-      "biography": "Profile information will be added here.",
+      "biography": "My research interests lie in studying the broad adjuvant potential of scorpion venom and venom-derived bioactive molecules as adjuvants for viral vaccines. In parallel, I am also involved in the development of a KFDV-specific rapid diagnostic kit.",
       "research_interests": "Virology, immunology",
       "academic_journey": "MSc in Microbiology, Kuvempu University (2024); BSc in Botany, Chemistry, and Zoology, Krishna Devaraya University (2022).",
       "photo_url": "../assets/img/students/mb-pruthviraj-d.png",
@@ -1505,11 +1511,9 @@
       "supervisor": "Prof Thippeswamy B",
       "email": "chaitragowda.1812@gmail.com",
       "orcid": "0009-0004-4583-9827",
-      "biography": "Profile information will be added here.",
-      "biography_incomplete": true,
-      "biography_draft": "My research focuses on medicinal plants and their associated endophytic fungi, particularly their potential antifungal activity against mu",
+      "biography": "My research focuses on medicinal plants and their associated endophytic fungi, particularly their potential antifungal activity against mucormycosis-causing pathogens. I am exploring the green synthesis of silver nanoparticles using endophytic fungal culture filtrates and investigating their potential as antifungal agents against clinically relevant Mucorales. My work integrates medical mycology, endophytic fungal research, and green nanotechnology to explore promising approaches for antifungal development. I am interested in developing sustainable, biologically mediated strategies to address challenging fungal infections.",
       "research_interests": "Endophytic fungi, nanotechnology, green synthesis",
-      "academic_journey": "Information to be added.",
+      "academic_journey": "MSc in Microbiology, Kuvempu University, Shankaraghatta 2022 BSc in Botany, Chemistry, Microbiology, Sir M. V. Science College, Bommanakatte, Bhadravathi 2020",
       "modules_taught": [
         "Quantitative genetics"
       ],
@@ -1554,7 +1558,8 @@
         "Molecular Biology"
       ],
       "photo_url": "../assets/img/students/mb-dhanyakumari.png",
-      "publications": []
+      "publications": [],
+      "scholar_url": "https://scholar.google.com/citations?user=XWPgFdQAAAAJ&hl=en"
     },
     {
       "id": "veda-h-t",
